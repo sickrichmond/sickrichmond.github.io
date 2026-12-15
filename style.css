@@ -398,7 +398,7 @@ footer a:hover .arrow {
   }
 }
 
-/* Research questions, software and CV */
+/* Research topics, software and CV */
 .research {
   display: grid;
   grid-template-columns: 32% minmax(0, 1fr);
@@ -428,13 +428,29 @@ h3 {
   max-width: 66ch;
   text-wrap: pretty;
 }
+.interests article {
+  display: grid;
+  grid-template-columns: clamp(64px, 6vw, 80px) 1fr;
+  column-gap: clamp(18px, 2vw, 30px);
+  align-content: center;
+}
+.interests img {
+  grid-row: span 2;
+  align-self: center;
+  width: 100%;
+  height: auto;
+}
 .interests h3 {
+  align-self: end;
   font: 420 clamp(26px, 2.1vw, 30px)/1.2 var(--serif);
   letter-spacing: -0.016em;
-  text-wrap: pretty;
+  text-wrap: balance;
+}
+.interests h3 + p {
+  margin-top: 4px;
 }
 .interests article + article {
-  margin-top: 36px;
+  margin-top: 28px;
 }
 h3 + p {
   margin-top: 8px;
@@ -785,11 +801,15 @@ footer {
   .intro {
     padding-bottom: 27vw;
   }
-  .interests h3 {
-    font-size: 25px;
+  .interests article {
+    grid-template-columns: 58px 1fr;
+    column-gap: 14px;
   }
-  .interests article + article {
-    margin-top: 28px;
+  .interests h3 {
+    font-size: 22px;
+  }
+  .interests img {
+    align-self: start;
   }
 }
 @media (max-width: 380px) {

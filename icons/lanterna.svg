@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="#114979">
+  <!-- The two square stages of the Lanterna, seen from the water -->
+  <path fill="#de501e" d="M37 20 4 9l-2 17 35-3Zm21-1 33-9 2 17-35-5Z"/>
+  <path fill="#fffbf2" d="m3 16 31 5-31-3Zm88 1-28 4 29-2Z"/>
+  <path d="M47 3h2v6c4 1 7 3 8 7H39c1-4 4-6 8-7Zm-7 14h16v10h-3v-8H43v8h-3Z"/>
+  <path fill="#de501e" d="M45 19h6v7h-6Z"/>
+  <path d="M36 24h2v3h20v-3h2v6l-4 3v15h5v4l-3 3 1 17 9 2 10 5 10 1-5 3H7l6-5 7-1 7-6 10-1 1-16-3-3v-3h5V33l-4-3Z"/>
+  <path fill="#fffbf2" d="M42 33h9v15h-9Zm-2 22h12v17H39Zm-9 19h20v6H25Zm-8 1-7 5 7-1Zm33 1 8 2-1 2Z"/>
+  <path d="M45 37h2v5h-2Zm-1 22h2v5h-2Zm-1 21v-3a2 2 0 0 1 4 0v3Z"/>
+  <path stroke="#fffbf2" stroke-width="1.2" d="M38 29h19M37 50h20m-5-13 3-2m-3 6 3-2m-3 6 3-2m-2 17 4-3m-4 7 4-3m-4 7 4-3m-4 7 4-3M44 13l3-2"/>
+  <path d="M3 85h48l-8 2-24 1Zm49 2 5-2h36l-9 2Zm-30 4 13-1 42-1-12 3ZM7 46q7-2 10 2 4-6 12-5-9 2-12 9-4-5-10-6Zm61-10q6-1 9 2 4-5 11-4-8 2-11 7Z"/>
+</svg>
