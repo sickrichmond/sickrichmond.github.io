@@ -67,7 +67,7 @@
   if (demo && typeof Element.prototype.animate === 'function') {
     const button = demo.querySelector('.replay');
     let running = [];
-    button.hidden = false;
+    button.hidden = reduce.matches;
     button.addEventListener('click',() => {
       running.forEach(a => a.cancel());
       running = [];
@@ -78,6 +78,6 @@
       const result = demo.querySelector('.demo-result');
       running.push(result.animate([{opacity:.1,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,delay:650,fill:'both',easing:'ease-out'}));
     });
-    reduce.addEventListener?.('change',() => {if(reduce.matches)running.forEach(a=>a.cancel());});
+    reduce.addEventListener?.('change',() => {button.hidden=reduce.matches;if(reduce.matches)running.forEach(a=>a.cancel());});
   }
 })();
