@@ -151,6 +151,11 @@ footer,
   background: var(--sky);
   z-index: -1;
 }
+.wordmark {
+  display: grid;
+  align-items: center;
+  min-height: 44px;
+}
 .wordmark img {
   display: block;
 }
@@ -388,7 +393,7 @@ footer a:hover .arrow {
   bottom: -5%;
   left: -68%;
   rotate: -12deg;
-  background: url("postmark.svg") center/contain no-repeat;
+  background: url("postmark.svg?v=rt-1") center/contain no-repeat;
   opacity: 0.85;
   pointer-events: none;
 }
@@ -701,8 +706,8 @@ footer {
     --header: 66px;
   }
   .wordmark img {
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: auto;
   }
   .section-nav {
     gap: 3vw;
@@ -816,7 +821,7 @@ footer {
     gap: 2.2vw;
   }
   .wordmark img {
-    width: 28px;
+    width: 31px;
   }
   .lead {
     font-size: 16px;
