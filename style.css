@@ -280,7 +280,7 @@ footer a {
   display: grid;
   grid-template-columns: 72% 28%;
   align-items: center;
-  padding-block: clamp(50px, 5vw, 86px) max(20vw, 160px);
+  padding-block: clamp(50px, 5vw, 86px) max(20vw + 10px, 160px);
 }
 .intro::before,
 .harbour {
@@ -636,11 +636,6 @@ footer {
   transform: rotate(180deg);
 }
 
-@media (min-width: 1380px) {
-  .intro {
-    padding-bottom: 17.5vw;
-  }
-}
 @media (max-width: 1050px) {
   :root {
     --gutter: 6%;
