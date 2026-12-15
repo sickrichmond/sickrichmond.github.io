@@ -13,7 +13,8 @@
 <div class="page">
 <header class="masthead">
 <a class="wordmark" href="./" aria-label="Riccardo Trebiani home">RT<span>.</span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#background">Background</a></nav>
+<nav class="section-nav" aria-label="Main navigation"><span class="nav-indicator" aria-hidden="true"></span><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#background">Background</a></nav>
+<div class="reading-progress" aria-hidden="true"></div>
 </header>
 <main id="main">
 <section class="intro" id="about" aria-labelledby="name">
@@ -21,7 +22,7 @@
 <p class="eyebrow">PhD researcher · University of Genoa</p>
 <h1 id="name">Riccardo<br>Trebiani<span>.</span></h1>
 <p class="lead">I study the security and alignment of multi-agent AI systems, with an emphasis on understanding and intervening in their internal representations.</p>
-<p>I am a PhD student in Security, Risk, and Vulnerability at the <a href="https://unige.it/en">University of Genoa</a>, funded by the <a href="https://ai4i.it/">Italian Institute of Artificial Intelligence (AI4I)</a>. My work explores how emerging vulnerabilities in agentic AI can be understood and mitigated through representation engineering and activation steering.</p>
+<p>I am a PhD student in Security, Risk, and Vulnerability at the <a href="https://unige.it/en">University of Genoa</a>, funded by <a href="https://ai4i.it/">AI4I</a>, within the Cybersecurity and Reliable Artificial Intelligence curriculum. Before my PhD, I studied computer engineering and worked on adversarial machine learning and AI-generated image attribution.</p>
 <div class="profile-links"><a class="external" href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn <span aria-hidden="true">↗</span></a><a class="external" href="https://github.com/sickrichmond">GitHub <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure class="portrait"><img src="portrait.webp" alt="Portrait of Riccardo Trebiani" width="860" height="1059"></figure>
@@ -31,16 +32,42 @@
 <div class="research-list">
 <article class="reveal"><h3>AI agent security &amp; alignment</h3><p>Investigating vulnerabilities in multi-agent systems, how language-model agents make decisions and select tools, and how their behavior can be made safer under adversarial conditions.</p></article>
 <article class="reveal"><h3>Representation engineering</h3><p>Studying internal representations of language models and exploring activation steering as a way to understand and influence agent behavior.</p></article>
+<article class="reveal"><h3>Adversarial machine learning</h3><p>Evaluating adversarial attacks under consistent experimental conditions, with a focus on minimum-norm attacks and the reliability of robustness benchmarks.</p></article>
 <article class="reveal"><h3>Generative AI forensics</h3><p>Attributing synthetic images to their source models, exploring hyperbolic representations and studying robustness to image degradations.</p></article>
 </div>
 </section>
-<section class="research background reveal" id="background" aria-labelledby="background-title">
-<div class="section-label"><h2 id="background-title">Background</h2><p>Academic path</p></div>
+<section class="research" id="projects" aria-labelledby="projects-title">
+<div class="section-label"><h2 id="projects-title">Projects</h2><p>Selected research software</p></div>
 <div class="research-list">
-<article class="reveal"><p class="period">Nov 2026 – present</p><h3>PhD in Security, Risk, and Vulnerability</h3><p>University of Genoa · PhD scholarship funded by AI4I.</p></article>
-<article class="reveal"><p class="period">Before the PhD</p><h3>Master’s thesis research</h3><p>Supervised by Antonio Cinà, whose guidance inspired me to pursue research.</p></article>
-</div>
-</section>
+<article class="project reveal" id="attackbenchlib">
+<p class="period">2026 · Master's thesis</p>
+<h3 class="project-title">AttackBenchLib</h3>
+<p>A modular Python library for evaluating the optimality of minimum-norm adversarial attacks, extending AttackBench and unifying existing attack libraries.</p>
+<div class="project-links"><a class="external" href="https://github.com/sickrichmond/AttackBench">GitHub <span aria-hidden="true">↗</span></a><a class="external" href="https://pypi.org/project/attackbenchlib/">PyPI <span aria-hidden="true">↗</span></a><a class="external" href="https://attackbench.readthedocs.io/en/latest/index.html">Documentation <span aria-hidden="true">↗</span></a><button type="button" class="copy-link" hidden data-copy="attackbenchlib"><span aria-hidden="true">↗</span> <span class="copy-label">Copy link</span></button></div>
+<details class="expandable"><summary>How it works <span class="chevron" aria-hidden="true"></span></summary>
+<div class="detail-body">
+<p>The Best of Minimum Norm (BoMN) module evaluates multiple attacks for each sample and compares the perturbation norms of successful attacks. Weights &amp; Biases integration supports experiment tracking and optimality evaluation.</p>
+<figure class="bench-demo" aria-labelledby="demo-title">
+<div class="demo-header"><div><strong id="demo-title">Best of Minimum Norm</strong><small>Illustrative example · not experimental results</small></div><button class="replay" type="button" hidden>Run comparison <span aria-hidden="true">▶</span></button></div>
+<div class="demo-row"><span>Attack A</span><div class="demo-track"><i style="--value:.83"></i></div><span class="demo-number">0.83</span></div>
+<div class="demo-row best"><span>Attack B</span><div class="demo-track"><i style="--value:.32"></i></div><span class="demo-number">0.32</span></div>
+<div class="demo-row"><span>Attack C</span><div class="demo-track"><i style="--value:.61"></i></div><span class="demo-number">0.61</span></div>
+<figcaption class="demo-result"><span class="result-dot" aria-hidden="true"></span> Attack B has the smallest perturbation norm among these successful attacks.</figcaption>
+</figure>
+</div></details>
+</article>
+</div></section>
+<section class="research background" id="background" aria-labelledby="background-title">
+<div class="section-label"><h2 id="background-title">Background</h2><p>Education &amp; experience</p></div>
+<div class="research-list timeline">
+<h3 class="group-title">Education</h3>
+<article class="timeline-entry reveal"><p class="period">Nov 2026 – present</p><h3>PhD in Security, Risk, and Vulnerability</h3><p>University of Genoa · Cybersecurity and Reliable Artificial Intelligence · AI4I-funded scholarship.</p></article>
+<article class="timeline-entry reveal"><p class="period">Sep 2023 – Mar 2026</p><h3>MSc in Computer Engineering</h3><p>University of Genoa</p><details class="expandable"><summary>Thesis details <span class="chevron" aria-hidden="true"></span></summary><div class="detail-body"><p><em>Fixing Flawed Evaluations of Adversarial Attacks: Design and Implementation of a Unified Benchmarking Library.</em></p><p>Supervisors: Antonio Emanuele Cinà and Fabio Roli.</p><p>Final grade: 108/110.</p></div></details></article>
+<article class="timeline-entry reveal"><p class="period">Sep 2020 – Jul 2023</p><h3>BSc in Computer Engineering</h3><p>University of Genoa</p><details class="expandable"><summary>Thesis details <span class="chevron" aria-hidden="true"></span></summary><div class="detail-body"><p>TRGym, an Android application for workout planning and scheduling with Firebase integration.</p><p>Final grade: 103/110.</p></div></details></article>
+<h3 class="group-title">Experience</h3>
+<article class="timeline-entry reveal"><p class="period">From Apr 2026</p><h3>Research collaborator · sAIfer Lab</h3><p>Research on AI safety and security, focusing on AI-generated image attribution and adversarial attack evaluation.</p></article>
+<article class="timeline-entry reveal"><p class="period">Apr 2024 – Sep 2025</p><h3>Software engineering intern · EGO</h3><p>Worked on cloud-native dashboard infrastructure and frontend development.</p><details class="expandable"><summary>Work details <span class="chevron" aria-hidden="true"></span></summary><div class="detail-body"><p>Migrated EC2-based dashboards to a serverless architecture, containerized services with Docker, deployed them to AWS Lambda, and developed a centralized React landing page with dynamic routing.</p></div></details></article>
+</div></section>
 </main>
 <footer><span>© 2026 Riccardo Trebiani</span><div class="footer-links"><a href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn ↗</a><a href="https://github.com/sickrichmond">GitHub ↗</a></div></footer>
 </div>
