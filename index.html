@@ -20,11 +20,12 @@
           choice === "off" || (choice === "system" && reduced) ? "off" : "on";
       })();
     </script>
+    <link rel="preload" as="image" href="genova.webp" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=profile-1" />
-    <script src="motion.js?v=profile-1" defer></script>
+    <link rel="stylesheet" href="style.css?v=genova-1" />
+    <script src="motion.js?v=genova-1" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -49,7 +50,9 @@
     </svg>
     <div class="page">
       <header class="masthead">
-        <a class="wordmark" href="./" aria-label="RT. Riccardo Trebiani home">R<i>T</i><span>.</span></a>
+        <a class="wordmark" href="#about" aria-label="Riccardo Trebiani home"
+          ><img src="favicon.svg" width="46" height="46" alt=""
+        /></a>
         <nav class="section-nav" aria-label="Main navigation">
           <span class="nav-indicator" aria-hidden="true"></span><a href="#about">About</a
           ><a href="#research">Research</a><a href="#projects">Projects</a
@@ -59,6 +62,7 @@
           <button
             type="button"
             class="motion-toggle"
+            title="Motion settings"
             aria-expanded="false"
             aria-controls="preferences"
             aria-label="Motion settings"
@@ -66,7 +70,6 @@
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4" />
             </svg>
-            <span>Motion</span><span class="chevron" aria-hidden="true"></span>
           </button>
           <div id="preferences" hidden>
             <label for="motion-mode">Motion</label>
@@ -82,17 +85,15 @@
       </header>
       <main id="main">
         <section class="intro" id="about" aria-labelledby="name">
+          <img class="harbour" alt="" src="genova.webp" width="2172" height="724" fetchpriority="high" />
           <div class="intro-copy">
-            <p class="eyebrow">PhD researcher <span>·</span> University of Genoa</p>
-            <h1 id="name">Riccardo <em>Trebiani.</em></h1>
+            <p class="greeting"><span lang="it">Ciao</span>, I’m</p>
+            <h1 id="name">Riccardo Trebiani</h1>
             <p class="lead">
-              I study the security and alignment of multi-agent AI systems, focusing on how to understand and
-              influence their internal representations.
+              For my PhD at the <a href="https://unige.it/en">University of Genoa</a>, I study how AI agents
+              make decisions and what can go wrong when they work together.
             </p>
             <div class="profile-links">
-              <a class="primary" href="#research"
-                >Explore research <svg aria-hidden="true"><use href="#down" /></svg
-              ></a>
               <a class="external" href="https://github.com/sickrichmond"
                 ><svg aria-hidden="true"><use href="#github" /></svg>GitHub<svg
                   class="arrow"
@@ -110,91 +111,61 @@
             </div>
           </div>
           <figure class="portrait">
-            <img
-              src="portrait.webp"
-              alt="Portrait of Riccardo Trebiani"
-              width="300"
-              height="369"
-              fetchpriority="high"
-            />
+            <div class="stamp">
+              <img
+                src="portrait.webp"
+                alt="Portrait of Riccardo Trebiani"
+                width="300"
+                height="369"
+                fetchpriority="high"
+              />
+            </div>
           </figure>
         </section>
         <section class="research" id="research" aria-labelledby="research-title">
-          <div class="section-label">
-            <h2 id="research-title">Research</h2>
-            <p>Current interests</p>
-          </div>
+          <h2 id="research-title">Research</h2>
           <div class="research-list interests">
             <article class="reveal">
-              <svg class="topic" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="m24 6 17 10v17l-17 10-17-10V16L24 6v18m0 19V24L7 16m17 8 17-8M7 33l17-9 17 9" />
-                <g fill="var(--paper)">
-                  <circle cx="24" cy="6" r="3" />
-                  <circle cx="41" cy="16" r="3" />
-                  <circle cx="41" cy="33" r="3" />
-                  <circle cx="24" cy="43" r="3" />
-                  <circle cx="7" cy="33" r="3" />
-                  <circle cx="7" cy="16" r="3" />
-                </g>
-                <circle fill="currentColor" cx="24" cy="24" r="4" />
-              </svg>
-              <h3>AI agent security &amp; alignment</h3>
+              <h3>How does an AI agent decide which tool to use?</h3>
               <p>
-                Investigating vulnerabilities in multi-agent systems, how language-model agents make decisions
-                and select tools, and how their behavior can be made safer under adversarial conditions.
+                My research focuses on security and alignment in multi-agent systems. I study how language
+                models choose between tools and how those choices change when an agent receives misleading
+                information.
               </p>
             </article>
             <article class="reveal">
-              <svg class="topic" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="m4 15 20-10 20 10-20 10L4 15Zm0 9 20 10 20-10M4 33l20 10 20-10" />
-                <path opacity=".5" d="m14 10 20 10m-20 0 20-10" />
-              </svg>
-              <h3>Representation engineering</h3>
+              <h3>Can we change that decision from inside the model?</h3>
               <p>
-                Studying internal representations of language models and exploring activation steering as a
-                way to understand and influence agent behavior.
+                I use a technique called activation steering to explore how an agent’s behavior changes when I
+                adjust a language model’s internal representations.
               </p>
             </article>
             <article class="reveal">
-              <svg class="topic" viewBox="0 0 48 48" aria-hidden="true">
-                <circle cx="24" cy="24" r="18" />
-                <circle cx="24" cy="24" r="11" />
-                <circle cx="24" cy="24" r="4" />
-                <path d="M24 24 43 5m-8 0h8v8" />
-              </svg>
-              <h3>Adversarial machine learning</h3>
+              <h3>How small a change can fool a model?</h3>
               <p>
-                Evaluating adversarial attacks under consistent experimental conditions, with a focus on
-                minimum-norm attacks and the reliability of robustness benchmarks.
+                For my master’s thesis, I compared adversarial attacks under the same conditions. I built
+                <a href="#attackbenchlib">AttackBenchLib</a> to measure how close each attack comes to finding
+                the smallest change that works.
               </p>
             </article>
             <article class="reveal">
-              <svg class="topic" viewBox="0 0 48 48" aria-hidden="true">
-                <rect x="5" y="6" width="38" height="36" rx="3" />
-                <circle cx="17" cy="17" r="4" />
-                <path d="m5 36 11-10 6 6 12-14 9 11M32 6v36" />
-                <path d="M27 6v36M37 6v36" stroke-dasharray="2 4" />
-              </svg>
-              <h3>Generative AI forensics</h3>
+              <h3>Which model made this image?</h3>
               <p>
-                Attributing synthetic images to their source models, exploring hyperbolic representations and
-                studying robustness to image degradations.
+                In my work on AI-generated images, I explore whether hyperbolic representations can help
+                identify the source model, even after the image loses quality.
               </p>
             </article>
           </div>
         </section>
         <section class="research" id="projects" aria-labelledby="projects-title">
-          <div class="section-label">
-            <h2 id="projects-title">Projects</h2>
-            <p>Selected research software</p>
-          </div>
+          <h2 id="projects-title">Projects</h2>
           <div class="research-list">
             <article class="project reveal" id="attackbenchlib">
               <p class="period">2026 · Master's thesis</p>
               <h3 class="project-title">AttackBenchLib</h3>
               <p>
-                A modular Python library for evaluating the optimality of minimum-norm adversarial attacks,
-                extending AttackBench and unifying existing attack libraries.
+                I extended AttackBench to bring several Python attack libraries into one benchmark. It lets me
+                compare minimum-norm adversarial attacks without changing the evaluation setup between runs.
               </p>
               <div class="project-links">
                 <a class="external" href="https://github.com/sickrichmond/AttackBench"
@@ -257,17 +228,11 @@
           </div>
         </section>
         <section class="research background" id="background" aria-labelledby="background-title">
-          <div class="section-label">
-            <h2 id="background-title">Background</h2>
-            <p>Education &amp; experience</p>
-          </div>
+          <h2 id="background-title">Background</h2>
           <div class="research-list timeline">
             <p class="bio">
-              I’m a PhD student in Security, Risk, and Vulnerability at the
-              <a href="https://unige.it/en">University of Genoa</a>, funded by
-              <a href="https://ai4i.it/">AI4I</a>, within the Cybersecurity and Reliable Artificial
-              Intelligence curriculum. Before my PhD, I studied computer engineering and worked on adversarial
-              machine learning and AI-generated image attribution.
+              I studied computer engineering at the <a href="https://unige.it/en">University of Genoa</a>,
+              where I now work on AI security. My PhD is funded by <a href="https://ai4i.it/">AI4I</a>.
             </p>
             <h3 class="group-title">Education</h3>
             <article class="timeline-entry reveal">

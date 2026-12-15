@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 122" fill="none" stroke="#154570" stroke-width="2">
+  <defs>
+    <path id="top" d="M132 60a41 41 0 0 1 82 0"/>
+    <path id="bottom" d="M120 59a53 53 0 0 0 106 0"/>
+    <path id="wave" d="M3 42c27-15 76 16 111 0"/>
+  </defs>
+  <g stroke-linecap="round" stroke-width="2.8">
+    <use href="#wave"/>
+    <use href="#wave" y="12"/>
+    <use href="#wave" y="24"/>
+    <use href="#wave" y="36"/>
+  </g>
+  <circle cx="173" cy="61" r="57" stroke-width="3"/>
+  <circle cx="173" cy="61" r="35"/>
+  <g stroke="none" fill="#154570">
+    <text font-family="Arial,sans-serif" font-size="16" font-weight="bold" letter-spacing="3.5" text-anchor="middle">
+      <textPath href="#top" startOffset="50%">GENOVA</textPath>
+      <textPath href="#bottom" startOffset="50%">ITALIA</textPath>
+    </text>
+    <circle cx="127" cy="61" r="3"/><circle cx="219" cy="61" r="3"/>
+    <path d="M175 36q-9 17-22 28l22-3Zm4 7 12 20-12-2Zm-28 25 44-3-7 8-29 1Z"/>
+  </g>
+  <path d="M154 79q5-3 10 0t10 0 10 0 9 0"/>
+</svg>
