@@ -5,8 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Riccardo Trebiani — PhD researcher at the University of Genoa, working on the security and alignment of multi-agent AI systems.">
 <title>Riccardo Trebiani</title>
-<link rel="stylesheet" href="style.css">
-<script src="motion.js" defer></script>
+<script>
+(function(){var choice='system';try{choice=localStorage.getItem('site-motion')||'system'}catch(e){}if(choice!=='on'&&choice!=='off')choice='system';var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;document.documentElement.dataset.motion=choice==='off'||(choice==='system'&&reduced)?'off':'on';})();
+</script>
+<link rel="stylesheet" href="style.css?v=motion-3">
+<script src="motion.js?v=motion-3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,6 +27,7 @@
 <p class="lead">I study the security and alignment of multi-agent AI systems, with an emphasis on understanding and intervening in their internal representations.</p>
 <p>I am a PhD student in Security, Risk, and Vulnerability at the <a href="https://unige.it/en">University of Genoa</a>, funded by <a href="https://ai4i.it/">AI4I</a>, within the Cybersecurity and Reliable Artificial Intelligence curriculum. Before my PhD, I studied computer engineering and worked on adversarial machine learning and AI-generated image attribution.</p>
 <div class="profile-links"><a class="external" href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn <span aria-hidden="true">↗</span></a><a class="external" href="https://github.com/sickrichmond">GitHub <span aria-hidden="true">↗</span></a></div>
+<div class="motion-settings" hidden><label for="motion-mode">Motion</label><select id="motion-mode"><option value="system">System</option><option value="on">On</option><option value="off">Off</option></select><button type="button" class="replay-intro">Replay intro</button></div>
 </div>
 <figure class="portrait"><img src="portrait.webp" alt="Portrait of Riccardo Trebiani" width="860" height="1059"></figure>
 </section>
