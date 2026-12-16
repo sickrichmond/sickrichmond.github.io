@@ -13,8 +13,6 @@
   function applyMotion() {
     root.dataset.motion = motionOff() ? "off" : "on";
     if (replay) replay.hidden = motionOff();
-    const run = document.querySelector(".bench-demo .replay");
-    if (run && typeof Element.prototype.animate === "function") run.hidden = motionOff();
   }
   if (settings && mode && replay) {
     settings.hidden = false;
@@ -50,17 +48,14 @@
       toggle.focus({ preventScroll: true });
       if (location.hash) history.replaceState(history.state, "", "#about");
       window.scrollTo({ top: 0, behavior: "instant" });
-      const elements = document.querySelectorAll(".intro-copy > *, .portrait");
-      elements.forEach((el) => {
-        el.style.animation = "none";
-      });
-      void document.querySelector(".intro").offsetHeight;
-      elements.forEach((el) => {
-        el.style.removeProperty("animation");
-      });
+      const portrait = document.querySelector(".portrait");
+      portrait.classList.remove("postmarked");
+      void portrait.offsetHeight;
+      portrait.classList.add("postmarked");
     });
   }
   applyMotion();
+  document.querySelector(".portrait").classList.add("postmarked");
   if (reduce.addEventListener) reduce.addEventListener("change", applyMotion);
   else if (reduce.addListener) reduce.addListener(applyMotion);
   const nav = document.querySelector(".section-nav");
@@ -76,17 +71,10 @@
       );
       active = link;
     }
-    nav.style.setProperty("--nav-width", link.offsetWidth + "px");
-    nav.style.setProperty("--nav-x", link.offsetLeft + "px");
-    nav.classList.add("is-ready");
   }
   function update() {
     frame = 0;
-    const max = document.documentElement.scrollHeight - innerHeight;
-    document.documentElement.style.setProperty(
-      "--scroll-progress",
-      max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0,
-    );
+    const max = root.scrollHeight - innerHeight;
     const top = document.querySelector(".masthead").getBoundingClientRect().bottom + 65;
     let index = 0;
     sections.forEach((section, i) => {
@@ -103,22 +91,6 @@
   document.querySelectorAll("details").forEach((d) => d.addEventListener("toggle", schedule));
   update();
   document.fonts.ready.then(schedule);
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          if (!motionOff()) entry.target.classList.add("is-entering");
-          observer.unobserve(entry.target);
-        });
-      },
-      { threshold: 0.12 },
-    );
-    document.querySelectorAll(".reveal").forEach((el) => {
-      if (el.getBoundingClientRect().top >= innerHeight - 80 && !el.querySelector(".reveal"))
-        observer.observe(el);
-    });
-  }
   if (navigator.clipboard && window.isSecureContext)
     document.querySelectorAll("[data-copy]").forEach((button) => {
       button.hidden = false;
@@ -142,41 +114,4 @@
         }, 1800);
       });
     });
-  const demo = document.querySelector(".bench-demo");
-  if (demo && typeof Element.prototype.animate === "function") {
-    const button = demo.querySelector(".replay");
-    let running = [];
-    button.hidden = motionOff();
-    button.addEventListener("click", () => {
-      running.forEach((a) => a.cancel());
-      running = [];
-      if (motionOff()) return;
-      demo.querySelectorAll(".demo-track i").forEach((bar, i) => {
-        running.push(
-          bar.animate(
-            [
-              { transform: "scaleX(0)" },
-              { transform: "scaleX(" + bar.style.getPropertyValue("--value") + ")" },
-            ],
-            { duration: 480, delay: i * 100, easing: "cubic-bezier(.22,1,.36,1)", fill: "both" },
-          ),
-        );
-      });
-      const result = demo.querySelector(".demo-result");
-      running.push(
-        result.animate(
-          [
-            { opacity: 0.1, transform: "translateY(4px)" },
-            { opacity: 1, transform: "translateY(0)" },
-          ],
-          { duration: 260, delay: 650, fill: "both", easing: "ease-out" },
-        ),
-      );
-    });
-    const stopIfOff = () => {
-      if (motionOff()) running.forEach((a) => a.cancel());
-    };
-    reduce.addEventListener?.("change", stopIfOff);
-    mode?.addEventListener("change", stopIfOff);
-  }
 })();

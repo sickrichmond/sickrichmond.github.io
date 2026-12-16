@@ -24,13 +24,12 @@
     <link rel="icon" href="favicon.svg?v=rt-1" sizes="any" type="image/svg+xml" />
     <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=porto-rt-1" />
-    <script src="motion.js?v=genova-1" defer></script>
+    <link rel="stylesheet" href="style.css?v=profile-1" />
+    <script src="motion.js?v=profile-1" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-      <symbol id="out" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9" /></symbol>
       <symbol id="down" viewBox="0 0 20 20"><path d="M10 2v15m-6-6 6 6 6-6" /></symbol>
       <symbol id="github" viewBox="0 0 24 24">
         <path
@@ -54,8 +53,7 @@
           ><img src="monogram.svg" width="54" height="54" alt=""
         /></a>
         <nav class="section-nav" aria-label="Main navigation">
-          <span class="nav-indicator" aria-hidden="true"></span><a href="#about">About</a
-          ><a href="#research">Research</a><a href="#projects">Projects</a
+          <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Software</a
           ><a href="#background">Background</a>
         </nav>
         <div class="motion-settings" hidden>
@@ -78,36 +76,34 @@
               <option value="on">On</option>
               <option value="off">Off</option>
             </select>
-            <button type="button" class="replay-intro">Replay intro</button>
+            <button type="button" class="replay-intro">Replay postmark</button>
           </div>
         </div>
-        <div class="reading-progress" aria-hidden="true"></div>
       </header>
       <main id="main">
         <section class="intro" id="about" aria-labelledby="name">
-          <img class="harbour" alt="" src="genova.webp?v=porto-1" width="2172" height="724" fetchpriority="high" />
+          <img
+            class="harbour"
+            alt=""
+            src="genova.webp?v=porto-1"
+            width="2172"
+            height="724"
+            fetchpriority="high"
+          />
           <div class="intro-copy">
             <p class="greeting"><span lang="it">Ciao</span>, I’m</p>
             <h1 id="name">Riccardo Trebiani</h1>
             <p class="lead">
-              For my PhD at the <a href="https://unige.it/en">University of Genoa</a>, I study how AI agents
-              make decisions and what can go wrong when they work together.
+              I studied computer engineering at the <a href="https://unige.it/en">University of Genoa</a>. I’m
+              now doing my PhD there, looking at how one AI agent can mislead another.
             </p>
             <div class="profile-links">
-              <a class="external" href="https://github.com/sickrichmond"
-                ><svg aria-hidden="true"><use href="#github" /></svg>GitHub<svg
-                  class="arrow"
-                  aria-hidden="true"
-                >
-                  <use href="#out" /></svg
-              ></a>
-              <a class="external" href="https://www.linkedin.com/in/riccardotrebiani17/"
-                ><svg aria-hidden="true"><use href="#linkedin" /></svg>LinkedIn<svg
-                  class="arrow"
-                  aria-hidden="true"
-                >
-                  <use href="#out" /></svg
-              ></a>
+              <a class="external" href="https://github.com/sickrichmond">
+                <svg aria-hidden="true"><use href="#github" /></svg>GitHub
+              </a>
+              <a class="external" href="https://www.linkedin.com/in/riccardotrebiani17/">
+                <svg aria-hidden="true"><use href="#linkedin" /></svg>LinkedIn
+              </a>
             </div>
           </div>
           <figure class="portrait">
@@ -124,186 +120,179 @@
         </section>
         <section class="research" id="research" aria-labelledby="research-title">
           <h2 id="research-title">Research</h2>
-          <div class="research-list interests">
-            <article class="reveal">
+          <div class="interests">
+            <article>
               <img src="icons/lanterna.svg" alt="" width="80" height="80" />
               <h3>AI agent security &amp; alignment</h3>
-              <p>I study how misleading messages affect AI agents’ tool choices.</p>
+              <p>Whose instructions guide an agent’s choice of tools?</p>
             </article>
-            <article class="reveal">
+            <article>
               <img src="icons/compass.svg" alt="" width="80" height="80" />
               <h3>Representation engineering</h3>
-              <p>I explore how steering a model’s activations changes its decisions.</p>
+              <p>I test how steering a model’s activations affects its decisions.</p>
             </article>
-            <article class="reveal">
+            <article>
               <img src="icons/target.svg" alt="" width="80" height="80" />
               <h3>Adversarial machine learning</h3>
-              <p>I compare minimum-norm attacks with <a href="#attackbenchlib">AttackBenchLib</a>.</p>
+              <p>
+                <a href="#attackbenchlib">AttackBenchLib</a> compares minimum-norm attacks across libraries.
+              </p>
             </article>
-            <article class="reveal">
+            <article>
               <img src="icons/print.svg" alt="" width="80" height="80" />
               <h3>Generative AI forensics</h3>
-              <p>I trace AI-generated images back to the models that made them.</p>
+              <p>Can we trace a degraded image back to its source model?</p>
             </article>
           </div>
         </section>
-        <section class="research" id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title">Projects</h2>
-          <div class="research-list">
-            <article class="project reveal" id="attackbenchlib">
-              <p class="period">2026 · Master's thesis</p>
-              <h3 class="project-title">AttackBenchLib</h3>
-              <p>
-                I extended AttackBench to bring several Python attack libraries into one benchmark. It lets me
-                compare minimum-norm adversarial attacks without changing the evaluation setup between runs.
-              </p>
-              <div class="project-links">
-                <a class="external" href="https://github.com/sickrichmond/AttackBench"
-                  >GitHub<svg class="arrow" aria-hidden="true"><use href="#out" /></svg></a
-                ><a class="external" href="https://pypi.org/project/attackbenchlib/"
-                  >PyPI<svg class="arrow" aria-hidden="true"><use href="#out" /></svg></a
-                ><a class="external" href="https://attackbench.readthedocs.io/en/latest/index.html"
-                  >Documentation<svg class="arrow" aria-hidden="true"><use href="#out" /></svg></a
-                ><button type="button" class="copy-link" hidden data-copy="attackbenchlib">
-                  <svg viewBox="0 0 20 20" aria-hidden="true">
-                    <rect x="7" y="7" width="10" height="10" rx="2" />
-                    <path d="M4 13H3V3h10v1" /></svg
-                  ><span class="copy-label" aria-live="polite">Copy link</span>
-                </button>
-              </div>
-              <details class="expandable">
-                <summary>How it works <span class="chevron" aria-hidden="true"></span></summary>
-                <div class="detail-body">
-                  <p>
-                    The Best of Minimum Norm (BoMN) module evaluates multiple attacks for each sample and
-                    compares the perturbation norms of successful attacks. Weights &amp; Biases integration
-                    supports experiment tracking and optimality evaluation.
-                  </p>
-                  <figure class="bench-demo" aria-labelledby="demo-title">
-                    <div class="demo-header">
-                      <div>
-                        <strong id="demo-title">Best of Minimum Norm</strong
-                        ><small>Illustrative example · not experimental results</small>
-                      </div>
-                      <button class="replay" type="button" hidden>
-                        Run comparison
-                        <svg viewBox="0 0 16 16" aria-hidden="true">
-                          <path fill="currentColor" d="m4 3 8 5-8 5Z" />
-                        </svg>
-                      </button>
-                    </div>
-                    <div class="demo-row">
-                      <span>Attack A</span>
-                      <div class="demo-track"><i style="--value: 0.83"></i></div>
-                      <span class="demo-number">0.83</span>
-                    </div>
-                    <div class="demo-row best">
-                      <span>Attack B</span>
-                      <div class="demo-track"><i style="--value: 0.32"></i></div>
-                      <span class="demo-number">0.32</span>
-                    </div>
-                    <div class="demo-row">
-                      <span>Attack C</span>
-                      <div class="demo-track"><i style="--value: 0.61"></i></div>
-                      <span class="demo-number">0.61</span>
-                    </div>
-                    <figcaption class="demo-result">
-                      <span class="result-dot" aria-hidden="true"></span> Attack B has the smallest
-                      perturbation norm among these successful attacks.
-                    </figcaption>
-                  </figure>
-                </div>
-              </details>
-            </article>
-          </div>
-        </section>
-        <section class="research background" id="background" aria-labelledby="background-title">
-          <h2 id="background-title">Background</h2>
-          <div class="research-list timeline">
-            <p class="bio">
-              I studied computer engineering at the <a href="https://unige.it/en">University of Genoa</a>,
-              where I now work on AI security. My PhD is funded by <a href="https://ai4i.it/">AI4I</a>.
+        <section class="software" id="projects" aria-labelledby="attackbenchlib">
+          <div class="project">
+            <h2 id="attackbenchlib">AttackBenchLib</h2>
+            <p>
+              For my master’s thesis, I extended AttackBench so I could compare attacks from different Python
+              libraries on the same images, with the same model and settings.
             </p>
-            <h3 class="group-title">Education</h3>
-            <article class="timeline-entry reveal">
-              <p class="period">Nov 2026 – present</p>
-              <h3>PhD in Security, Risk, and Vulnerability</h3>
+            <p>
+              Shuffle the dataset and image 17 in one run might be image 42 in the next. To match results
+              across runs, the library identifies each image by a
+              <a href="https://attackbench.readthedocs.io/en/latest/faq.html#what-are-sample-hashes"
+                >hash of its pixels</a
+              >.
+            </p>
+            <div class="project-links">
+              <a href="https://attackbench.readthedocs.io/en/latest/index.html">Documentation</a>
+              <a href="https://github.com/sickrichmond/AttackBench">GitHub</a>
+              <a href="https://pypi.org/project/attackbenchlib/">PyPI</a>
+              <button type="button" class="copy-link" hidden data-copy="attackbenchlib">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <rect x="7" y="7" width="10" height="10" rx="2" />
+                  <path d="M4 13H3V3h10v1" /></svg
+                ><span class="copy-label" aria-live="polite">Copy link</span>
+              </button>
+            </div>
+          </div>
+          <figure class="bench-demo">
+            <table>
+              <caption>
+                How much did the image have to change?
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Example</th>
+                  <th scope="col">Attack A</th>
+                  <th scope="col">Attack B</th>
+                  <th scope="col">Attack C</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Image 1</th>
+                  <td>0.83</td>
+                  <td><span class="minimum">0.32</span></td>
+                  <td>0.61</td>
+                </tr>
+                <tr>
+                  <th scope="row">Image 2</th>
+                  <td><span class="minimum">0.24</span></td>
+                  <td>0.57</td>
+                  <td>0.49</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>
+              In this hypothetical example, all three attacks fooled the classifier. The smaller the distance,
+              the less the image changed.
+            </p>
+            <details class="comparison">
+              <summary>Which attack did best?</summary>
               <p>
-                University of Genoa · Cybersecurity and Reliable Artificial Intelligence · AI4I-funded
-                scholarship.
+                B needed the smallest change for the first image (0.32), and A for the second (0.24).
+                <a href="https://attackbench.readthedocs.io/en/latest/optimality.html#best-of-minnorm-bomn"
+                  >Best-of-MinNorm (BoMN)</a
+                >
+                keeps the smallest successful change for each image.
               </p>
+            </details>
+          </figure>
+        </section>
+        <section class="background" id="background" aria-labelledby="background-title">
+          <h2 id="background-title">Background</h2>
+          <div class="cv-group">
+            <h3>Education</h3>
+            <article>
+              <p class="period">Nov 2026 – present</p>
+              <div>
+                <h4>PhD in Security, Risk, and Vulnerability</h4>
+                <p>University of Genoa, Cybersecurity and Reliable Artificial Intelligence</p>
+                <p>My scholarship is funded by <a href="https://ai4i.it/">AI4I</a>.</p>
+              </div>
             </article>
-            <article class="timeline-entry reveal">
+            <article>
               <p class="period">Sep 2023 – Mar 2026</p>
-              <h3>MSc in Computer Engineering</h3>
-              <p>University of Genoa</p>
-              <details class="expandable">
-                <summary>Thesis details <span class="chevron" aria-hidden="true"></span></summary>
-                <div class="detail-body">
+              <div>
+                <h4>MSc in Computer Engineering</h4>
+                <p>University of Genoa</p>
+                <details>
+                  <summary>Master’s thesis and grade</summary>
                   <p>
                     <em
                       >Fixing Flawed Evaluations of Adversarial Attacks: Design and Implementation of a
                       Unified Benchmarking Library.</em
                     >
                   </p>
-                  <p>Supervisors: Antonio Emanuele Cinà and Fabio Roli.</p>
-                  <p>Final grade: 108/110.</p>
-                </div>
-              </details>
+                  <p>Antonio Emanuele Cinà and Fabio Roli supervised my thesis. I graduated with 108/110.</p>
+                </details>
+              </div>
             </article>
-            <article class="timeline-entry reveal">
+            <article>
               <p class="period">Sep 2020 – Jul 2023</p>
-              <h3>BSc in Computer Engineering</h3>
-              <p>University of Genoa</p>
-              <details class="expandable">
-                <summary>Thesis details <span class="chevron" aria-hidden="true"></span></summary>
-                <div class="detail-body">
+              <div>
+                <h4>BSc in Computer Engineering</h4>
+                <p>University of Genoa</p>
+                <details>
+                  <summary>Bachelor’s project and grade</summary>
                   <p>
-                    TRGym, an Android application for workout planning and scheduling with Firebase
-                    integration.
+                    I built TRGym, an Android app for planning and scheduling workouts, using Firebase. I
+                    graduated with 103/110.
                   </p>
-                  <p>Final grade: 103/110.</p>
-                </div>
-              </details>
+                </details>
+              </div>
             </article>
-            <h3 class="group-title">Experience</h3>
-            <article class="timeline-entry reveal">
+          </div>
+          <div class="cv-group">
+            <h3>Experience</h3>
+            <article>
               <p class="period">From Apr 2026</p>
-              <h3>Research collaborator · sAIfer Lab</h3>
-              <p>
-                Research on AI safety and security, focusing on AI-generated image attribution and adversarial
-                attack evaluation.
-              </p>
+              <div>
+                <h4>Research collaborator at <a href="https://www.saiferlab.ai/">sAIfer Lab</a></h4>
+                <p>
+                  I work on tracing generated images back to their source models and evaluating adversarial
+                  attacks.
+                </p>
+              </div>
             </article>
-            <article class="timeline-entry reveal">
+            <article>
               <p class="period">Apr 2024 – Sep 2025</p>
-              <h3>Software engineering intern · EGO</h3>
-              <p>Worked on cloud-native dashboard infrastructure and frontend development.</p>
-              <details class="expandable">
-                <summary>Work details <span class="chevron" aria-hidden="true"></span></summary>
-                <div class="detail-body">
+              <div>
+                <h4>Software engineering intern at EGO</h4>
+                <p>I moved dashboard services from EC2 to AWS Lambda.</p>
+                <details>
+                  <summary>Dashboard migration</summary>
                   <p>
-                    Migrated EC2-based dashboards to a serverless architecture, containerized services with
-                    Docker, deployed them to AWS Lambda, and developed a centralized React landing page with
-                    dynamic routing.
+                    I packaged the services in Docker containers and built a React page that routed users to
+                    the different dashboards.
                   </p>
-                </div>
-              </details>
+                </details>
+              </div>
             </article>
           </div>
         </section>
       </main>
       <footer>
         <span>© 2026 Riccardo Trebiani</span>
-        <div class="footer-links">
-          <a href="https://www.linkedin.com/in/riccardotrebiani17/"
-            >LinkedIn<svg class="arrow" aria-hidden="true"><use href="#out" /></svg></a
-          ><a href="https://github.com/sickrichmond"
-            >GitHub<svg class="arrow" aria-hidden="true"><use href="#out" /></svg></a
-          ><a href="#about" class="top"
-            >Back to top <svg aria-hidden="true"><use href="#down" /></svg
-          ></a>
-        </div>
+        <a href="#about" class="top"
+          >Back to top <svg aria-hidden="true"><use href="#down" /></svg
+        ></a>
       </footer>
     </div>
   </body>
