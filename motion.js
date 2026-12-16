@@ -45,8 +45,11 @@
     replay.addEventListener("click", () => {
       if (motionOff()) return;
       showPreferences(false);
-      toggle.focus({ preventScroll: true });
-      const postmark = document.querySelector(".postmark img");
+      const link = document.querySelector(".postmark");
+      link.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: "instant" });
+      if (location.hash) history.replaceState(history.state, "", "#about");
+      const postmark = link.querySelector("img");
       postmark.classList.remove("postmarked");
       void postmark.offsetHeight;
       postmark.classList.add("postmarked");

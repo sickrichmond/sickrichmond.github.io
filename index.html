@@ -22,21 +22,18 @@
     </script>
     <link rel="preload" as="image" href="genova.webp?v=porto-1" />
     <link rel="icon" href="favicon.svg?v=rt-1" sizes="any" type="image/svg+xml" />
-    <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=genova-print-1" />
-    <script src="motion.js?v=genova-print-1" defer></script>
+    <link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css?v=letter-1" />
+    <script src="motion.js?v=letter-1" defer></script>
   </head>
   <body id="about">
     <a class="skip" href="#main">Skip to content</a>
     <div class="page">
       <header class="masthead">
-        <h1>
-          <a class="wordmark" href="#about">
-            <img src="monogram.svg" width="46" height="46" alt="" />
-            Riccardo Trebiani
-          </a>
-        </h1>
+        <a class="wordmark" href="#about" aria-label="Riccardo Trebiani home">
+          <img src="monogram.svg" width="50" height="50" alt="" />
+        </a>
         <nav class="section-nav" aria-label="Main navigation">
           <a href="#research">Research</a>
           <a href="#projects">Software</a>
@@ -44,33 +41,47 @@
         </nav>
       </header>
       <main id="main">
-        <img
-          class="harbour"
-          alt="Genoa’s Porto Antico, from the Lanterna to the Bigo"
-          src="genova.webp?v=porto-1"
-          width="2172"
-          height="724"
-          fetchpriority="high"
-        />
-        <div class="intro">
-          <div class="portrait">
-            <img src="portrait.webp" alt="Riccardo Trebiani" width="300" height="369" fetchpriority="high" />
-          </div>
-          <div class="intro-copy">
-            <p>
-              I’m a PhD student at the <a href="https://unige.it/en">University of Genoa</a>. I study how AI
-              agents decide which instructions to follow when one agent sends another a misleading message.
-            </p>
-            <p>
-              I also work with <a href="https://www.saiferlab.ai/">sAIfer Lab</a> on computer vision. For my
-              master’s in computer engineering, I built <a href="#attackbenchlib">AttackBenchLib</a> to
-              compare adversarial attacks on image classifiers.
-            </p>
-            <div class="profile-links">
-              <a href="https://github.com/sickrichmond">GitHub</a>
-              <a href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn</a>
+        <div class="postcard">
+          <div class="intro">
+            <h1>Riccardo Trebiani</h1>
+            <div class="portrait">
+              <div class="stamp">
+                <img
+                  src="portrait.webp"
+                  alt="Riccardo Trebiani"
+                  width="300"
+                  height="369"
+                  fetchpriority="high"
+                />
+              </div>
+              <a
+                class="postmark"
+                href="https://www.philastempel.de/stempel/zeigen/716210"
+                aria-label="Original Genova Ferrovia postmark, 13 August 1948"
+              >
+                <img src="postmark.svg?v=ferrovia-1" width="152" height="66" alt="" />
+              </a>
+            </div>
+            <div class="intro-copy">
+              <p>
+                <span lang="it">Ciao!</span> I’m a PhD student at the
+                <a href="https://unige.it/en">University of Genoa</a>. I study how AI agents decide whose
+                instructions to follow, especially when one agent misleads another.
+              </p>
+              <div class="profile-links">
+                <a href="https://github.com/sickrichmond">GitHub</a>
+                <a href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn</a>
+              </div>
             </div>
           </div>
+          <img
+            class="harbour"
+            alt="Genoa’s Porto Antico, from the Lanterna to the Bigo"
+            src="genova.webp?v=porto-1"
+            width="2172"
+            height="724"
+            fetchpriority="high"
+          />
         </div>
         <section class="research" id="research" aria-labelledby="research-title">
           <h2 id="research-title">Research</h2>
@@ -78,22 +89,22 @@
             <article>
               <img src="icons/lanterna.svg" alt="" width="80" height="80" />
               <h3>AI agent security &amp; alignment</h3>
-              <p>How a message from another agent can change which tool a model uses.</p>
+              <p>How misleading messages affect an agent’s choice of tools.</p>
             </article>
             <article>
               <img src="icons/compass.svg" alt="" width="80" height="80" />
               <h3>Representation engineering</h3>
-              <p>Steering a language model by changing its internal activations.</p>
+              <p>Steering a language model through its internal activations.</p>
             </article>
             <article>
               <img src="icons/target.svg" alt="" width="80" height="80" />
               <h3>Adversarial machine learning</h3>
-              <p>How small a change can make a classifier mislabel an image?</p>
+              <p>Comparing minimum-norm attacks with <a href="#attackbenchlib">AttackBenchLib</a>.</p>
             </article>
             <article>
               <img src="icons/print.svg" alt="" width="80" height="80" />
               <h3>Generative AI forensics</h3>
-              <p>Identifying the source model of a degraded image.</p>
+              <p>Tracing a degraded image back to the model that generated it.</p>
             </article>
           </div>
         </section>
@@ -102,7 +113,7 @@
           <div class="project">
             <h3 id="attackbenchlib">AttackBenchLib</h3>
             <p>
-              I extended <a href="https://arxiv.org/abs/2404.19460">AttackBench</a>
+              For my master’s thesis, I extended <a href="https://arxiv.org/abs/2404.19460">AttackBench</a>
               to run attacks from several Python libraries under the same conditions.
             </p>
             <p>
@@ -123,40 +134,42 @@
                 ><span class="copy-label" aria-live="polite">Copy link</span>
               </button>
             </div>
-            <details class="bench-demo">
-              <summary>Example of a per-image comparison</summary>
-              <table>
-                <caption>
-                  How much did the image have to change?
-                </caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Example</th>
-                    <th scope="col">Attack A</th>
-                    <th scope="col">Attack B</th>
-                    <th scope="col">Attack C</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Image 1</th>
-                    <td>0.83</td>
-                    <td><span class="minimum">0.32</span></td>
-                    <td>0.61</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Image 2</th>
-                    <td><span class="minimum">0.24</span></td>
-                    <td>0.57</td>
-                    <td>0.49</td>
-                  </tr>
-                </tbody>
-              </table>
-              <p>
-                In this hypothetical example, all three attacks fooled the classifier. The smaller the
-                distance, the less the image changed.
-              </p>
+          </div>
+          <div class="bench-demo">
+            <table>
+              <caption>
+                A two-image example
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Example</th>
+                  <th scope="col">Attack A</th>
+                  <th scope="col">Attack B</th>
+                  <th scope="col">Attack C</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Image 1</th>
+                  <td>0.83</td>
+                  <td><span class="minimum">0.32</span></td>
+                  <td>0.61</td>
+                </tr>
+                <tr>
+                  <th scope="row">Image 2</th>
+                  <td><span class="minimum">0.24</span></td>
+                  <td>0.57</td>
+                  <td>0.49</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>
+              These distances are illustrative. Each attack fooled the classifier. A smaller number means a
+              smaller change to the image.
+            </p>
 
+            <details>
+              <summary>How to read the results</summary>
               <p>
                 B needed the smallest change for the first image (0.32), and A for the second (0.24).
                 <a href="https://attackbench.readthedocs.io/en/latest/optimality.html#best-of-minnorm-bomn"
@@ -245,13 +258,6 @@
         </section>
       </main>
       <footer>
-        <a
-          class="postmark"
-          href="https://www.philastempel.de/stempel/zeigen/716210"
-          aria-label="Original Genova Ferrovia postmark, 13 August 1948"
-        >
-          <img src="postmark.svg?v=ferrovia-1" width="152" height="66" alt="" />
-        </a>
         <span>© 2026 Riccardo Trebiani</span>
         <div class="motion-settings" hidden>
           <button
@@ -271,7 +277,7 @@
               <option value="on">On</option>
               <option value="off">Off</option>
             </select>
-            <button type="button" class="replay-postmark">Animate postmark</button>
+            <button type="button" class="replay-postmark">Replay postmark</button>
           </div>
         </div>
         <a href="#about" class="top">Back to top</a>
