@@ -24,137 +24,90 @@
     <link rel="icon" href="favicon.svg?v=rt-1" sizes="any" type="image/svg+xml" />
     <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=ferrovia-1" />
-    <script src="motion.js?v=profile-1" defer></script>
+    <link rel="stylesheet" href="style.css?v=genova-print-1" />
+    <script src="motion.js?v=genova-print-1" defer></script>
   </head>
-  <body>
+  <body id="about">
     <a class="skip" href="#main">Skip to content</a>
-    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-      <symbol id="down" viewBox="0 0 20 20"><path d="M10 2v15m-6-6 6 6 6-6" /></symbol>
-      <symbol id="github" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          stroke="none"
-          d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.27 3.38.98.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11.1 11.1 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
-        />
-      </symbol>
-      <symbol id="linkedin" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          stroke="none"
-          fill-rule="evenodd"
-          d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.4 8.3v10.3h3.3V9.3ZM6 4a1.9 1.9 0 1 0 0 3.8A1.9 1.9 0 0 0 6 4Zm4 5.3v10.3h3.3v-5.3c0-2.9 3.7-3.1 3.7 0v5.3h3.2v-6c0-5.3-5.1-5.6-7-2.9V9.3Z"
-        />
-      </symbol>
-    </svg>
     <div class="page">
       <header class="masthead">
-        <a class="wordmark" href="#about" aria-label="Riccardo Trebiani home"
-          ><img src="monogram.svg" width="54" height="54" alt=""
-        /></a>
+        <h1>
+          <a class="wordmark" href="#about">
+            <img src="monogram.svg" width="46" height="46" alt="" />
+            Riccardo Trebiani
+          </a>
+        </h1>
         <nav class="section-nav" aria-label="Main navigation">
-          <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Software</a
-          ><a href="#background">Background</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Software</a>
+          <a href="#background">Background</a>
         </nav>
-        <div class="motion-settings" hidden>
-          <button
-            type="button"
-            class="motion-toggle"
-            title="Motion settings"
-            aria-expanded="false"
-            aria-controls="preferences"
-            aria-label="Motion settings"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4" />
-            </svg>
-          </button>
-          <div id="preferences" hidden>
-            <label for="motion-mode">Motion</label>
-            <select id="motion-mode">
-              <option value="system">System</option>
-              <option value="on">On</option>
-              <option value="off">Off</option>
-            </select>
-            <button type="button" class="replay-intro">Replay postmark</button>
-          </div>
-        </div>
       </header>
       <main id="main">
-        <section class="intro" id="about" aria-labelledby="name">
-          <img
-            class="harbour"
-            alt=""
-            src="genova.webp?v=porto-1"
-            width="2172"
-            height="724"
-            fetchpriority="high"
-          />
+        <img
+          class="harbour"
+          alt="Genoa’s Porto Antico, from the Lanterna to the Bigo"
+          src="genova.webp?v=porto-1"
+          width="2172"
+          height="724"
+          fetchpriority="high"
+        />
+        <div class="intro">
+          <div class="portrait">
+            <img src="portrait.webp" alt="Riccardo Trebiani" width="300" height="369" fetchpriority="high" />
+          </div>
           <div class="intro-copy">
-            <p class="greeting"><span lang="it">Ciao</span>, I’m</p>
-            <h1 id="name">Riccardo Trebiani</h1>
-            <p class="lead">
-              I studied computer engineering at the <a href="https://unige.it/en">University of Genoa</a>. I’m
-              now doing my PhD there, looking at how one AI agent can mislead another.
+            <p>
+              I’m a PhD student at the <a href="https://unige.it/en">University of Genoa</a>. I study how AI
+              agents decide which instructions to follow when one agent sends another a misleading message.
+            </p>
+            <p>
+              I also work with <a href="https://www.saiferlab.ai/">sAIfer Lab</a> on computer vision. For my
+              master’s in computer engineering, I built <a href="#attackbenchlib">AttackBenchLib</a> to
+              compare adversarial attacks on image classifiers.
             </p>
             <div class="profile-links">
-              <a class="external" href="https://github.com/sickrichmond">
-                <svg aria-hidden="true"><use href="#github" /></svg>GitHub
-              </a>
-              <a class="external" href="https://www.linkedin.com/in/riccardotrebiani17/">
-                <svg aria-hidden="true"><use href="#linkedin" /></svg>LinkedIn
-              </a>
+              <a href="https://github.com/sickrichmond">GitHub</a>
+              <a href="https://www.linkedin.com/in/riccardotrebiani17/">LinkedIn</a>
             </div>
           </div>
-          <figure class="portrait">
-            <div class="stamp">
-              <img
-                src="portrait.webp"
-                alt="Portrait of Riccardo Trebiani"
-                width="300"
-                height="369"
-                fetchpriority="high"
-              />
-            </div>
-          </figure>
-        </section>
+        </div>
         <section class="research" id="research" aria-labelledby="research-title">
           <h2 id="research-title">Research</h2>
           <div class="interests">
             <article>
               <img src="icons/lanterna.svg" alt="" width="80" height="80" />
               <h3>AI agent security &amp; alignment</h3>
-              <p>Whose instructions guide an agent’s choice of tools?</p>
+              <p>How a message from another agent can change which tool a model uses.</p>
             </article>
             <article>
               <img src="icons/compass.svg" alt="" width="80" height="80" />
               <h3>Representation engineering</h3>
-              <p>I test how steering a model’s activations affects its decisions.</p>
+              <p>Steering a language model by changing its internal activations.</p>
             </article>
             <article>
               <img src="icons/target.svg" alt="" width="80" height="80" />
               <h3>Adversarial machine learning</h3>
-              <p>
-                <a href="#attackbenchlib">AttackBenchLib</a> compares minimum-norm attacks across libraries.
-              </p>
+              <p>How small a change can make a classifier mislabel an image?</p>
             </article>
             <article>
               <img src="icons/print.svg" alt="" width="80" height="80" />
               <h3>Generative AI forensics</h3>
-              <p>Can we trace a degraded image back to its source model?</p>
+              <p>Identifying the source model of a degraded image.</p>
             </article>
           </div>
         </section>
-        <section class="software" id="projects" aria-labelledby="attackbenchlib">
+        <section class="software" id="projects" aria-labelledby="software-title">
+          <h2 id="software-title">Software</h2>
           <div class="project">
-            <h2 id="attackbenchlib">AttackBenchLib</h2>
+            <h3 id="attackbenchlib">AttackBenchLib</h3>
             <p>
-              For my master’s thesis, I extended AttackBench so I could compare attacks from different Python
-              libraries on the same images, with the same model and settings.
+              I extended <a href="https://arxiv.org/abs/2404.19460">AttackBench</a>
+              to run attacks from several Python libraries under the same conditions.
             </p>
             <p>
-              Shuffle the dataset and image 17 in one run might be image 42 in the next. To match results
-              across runs, the library identifies each image by a
+              Image 17 in one run might be image 42 in the next if you shuffle the dataset. To compare the
+              same image across runs, the library uses a
               <a href="https://attackbench.readthedocs.io/en/latest/faq.html#what-are-sample-hashes"
                 >hash of its pixels</a
               >.
@@ -170,41 +123,40 @@
                 ><span class="copy-label" aria-live="polite">Copy link</span>
               </button>
             </div>
-          </div>
-          <figure class="bench-demo">
-            <table>
-              <caption>
-                How much did the image have to change?
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Example</th>
-                  <th scope="col">Attack A</th>
-                  <th scope="col">Attack B</th>
-                  <th scope="col">Attack C</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Image 1</th>
-                  <td>0.83</td>
-                  <td><span class="minimum">0.32</span></td>
-                  <td>0.61</td>
-                </tr>
-                <tr>
-                  <th scope="row">Image 2</th>
-                  <td><span class="minimum">0.24</span></td>
-                  <td>0.57</td>
-                  <td>0.49</td>
-                </tr>
-              </tbody>
-            </table>
-            <p>
-              In this hypothetical example, all three attacks fooled the classifier. The smaller the distance,
-              the less the image changed.
-            </p>
-            <details class="comparison">
-              <summary>Which attack did best?</summary>
+            <details class="bench-demo">
+              <summary>Example of a per-image comparison</summary>
+              <table>
+                <caption>
+                  How much did the image have to change?
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Example</th>
+                    <th scope="col">Attack A</th>
+                    <th scope="col">Attack B</th>
+                    <th scope="col">Attack C</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Image 1</th>
+                    <td>0.83</td>
+                    <td><span class="minimum">0.32</span></td>
+                    <td>0.61</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Image 2</th>
+                    <td><span class="minimum">0.24</span></td>
+                    <td>0.57</td>
+                    <td>0.49</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                In this hypothetical example, all three attacks fooled the classifier. The smaller the
+                distance, the less the image changed.
+              </p>
+
               <p>
                 B needed the smallest change for the first image (0.32), and A for the second (0.24).
                 <a href="https://attackbench.readthedocs.io/en/latest/optimality.html#best-of-minnorm-bomn"
@@ -213,86 +165,116 @@
                 keeps the smallest successful change for each image.
               </p>
             </details>
-          </figure>
+          </div>
         </section>
         <section class="background" id="background" aria-labelledby="background-title">
           <h2 id="background-title">Background</h2>
-          <div class="cv-group">
-            <h3>Education</h3>
-            <article>
-              <p class="period">Nov 2026 – present</p>
-              <div>
-                <h4>PhD in Security, Risk, and Vulnerability</h4>
-                <p>University of Genoa, Cybersecurity and Reliable Artificial Intelligence</p>
-                <p>My scholarship is funded by <a href="https://ai4i.it/">AI4I</a>.</p>
-              </div>
-            </article>
-            <article>
-              <p class="period">Sep 2023 – Mar 2026</p>
-              <div>
-                <h4>MSc in Computer Engineering</h4>
-                <p>University of Genoa</p>
-                <details>
-                  <summary>Master’s thesis and grade</summary>
+          <div class="cv">
+            <div class="cv-group">
+              <h3>Education</h3>
+              <article>
+                <p class="period">Nov 2026 – present</p>
+                <div>
+                  <h4>PhD in Security, Risk, and Vulnerability</h4>
+                  <p>University of Genoa, Cybersecurity and Reliable Artificial Intelligence</p>
+                  <p>My scholarship is funded by <a href="https://ai4i.it/">AI4I</a>.</p>
+                </div>
+              </article>
+              <article>
+                <p class="period">Sep 2023 – Mar 2026</p>
+                <div>
+                  <h4>MSc in Computer Engineering</h4>
+                  <p>University of Genoa</p>
+                  <details>
+                    <summary>Master’s thesis and grade</summary>
+                    <p>
+                      <em
+                        >Fixing Flawed Evaluations of Adversarial Attacks: Design and Implementation of a
+                        Unified Benchmarking Library.</em
+                      >
+                    </p>
+                    <p>
+                      Antonio Emanuele Cinà and Fabio Roli supervised my thesis. I graduated with 108/110.
+                    </p>
+                  </details>
+                </div>
+              </article>
+              <article>
+                <p class="period">Sep 2020 – Jul 2023</p>
+                <div>
+                  <h4>BSc in Computer Engineering</h4>
+                  <p>University of Genoa</p>
+                  <details>
+                    <summary>Bachelor’s project and grade</summary>
+                    <p>
+                      I built TRGym, an Android app for planning and scheduling workouts, using Firebase. I
+                      graduated with 103/110.
+                    </p>
+                  </details>
+                </div>
+              </article>
+            </div>
+            <div class="cv-group">
+              <h3>Experience</h3>
+              <article>
+                <p class="period">From Apr 2026</p>
+                <div>
+                  <h4>Research collaborator at <a href="https://www.saiferlab.ai/">sAIfer Lab</a></h4>
                   <p>
-                    <em
-                      >Fixing Flawed Evaluations of Adversarial Attacks: Design and Implementation of a
-                      Unified Benchmarking Library.</em
-                    >
+                    I work on tracing generated images back to their source models and evaluating adversarial
+                    attacks.
                   </p>
-                  <p>Antonio Emanuele Cinà and Fabio Roli supervised my thesis. I graduated with 108/110.</p>
-                </details>
-              </div>
-            </article>
-            <article>
-              <p class="period">Sep 2020 – Jul 2023</p>
-              <div>
-                <h4>BSc in Computer Engineering</h4>
-                <p>University of Genoa</p>
-                <details>
-                  <summary>Bachelor’s project and grade</summary>
-                  <p>
-                    I built TRGym, an Android app for planning and scheduling workouts, using Firebase. I
-                    graduated with 103/110.
-                  </p>
-                </details>
-              </div>
-            </article>
-          </div>
-          <div class="cv-group">
-            <h3>Experience</h3>
-            <article>
-              <p class="period">From Apr 2026</p>
-              <div>
-                <h4>Research collaborator at <a href="https://www.saiferlab.ai/">sAIfer Lab</a></h4>
-                <p>
-                  I work on tracing generated images back to their source models and evaluating adversarial
-                  attacks.
-                </p>
-              </div>
-            </article>
-            <article>
-              <p class="period">Apr 2024 – Sep 2025</p>
-              <div>
-                <h4>Software engineering intern at EGO</h4>
-                <p>I moved dashboard services from EC2 to AWS Lambda.</p>
-                <details>
-                  <summary>Dashboard migration</summary>
-                  <p>
-                    I packaged the services in Docker containers and built a React page that routed users to
-                    the different dashboards.
-                  </p>
-                </details>
-              </div>
-            </article>
+                </div>
+              </article>
+              <article>
+                <p class="period">Apr 2024 – Sep 2025</p>
+                <div>
+                  <h4>Software engineering intern at EGO</h4>
+                  <p>I moved dashboard services from EC2 to AWS Lambda.</p>
+                  <details>
+                    <summary>Dashboard migration</summary>
+                    <p>
+                      I packaged the services in Docker containers and built a React page that routed users to
+                      the different dashboards.
+                    </p>
+                  </details>
+                </div>
+              </article>
+            </div>
           </div>
         </section>
       </main>
       <footer>
+        <a
+          class="postmark"
+          href="https://www.philastempel.de/stempel/zeigen/716210"
+          aria-label="Original Genova Ferrovia postmark, 13 August 1948"
+        >
+          <img src="postmark.svg?v=ferrovia-1" width="152" height="66" alt="" />
+        </a>
         <span>© 2026 Riccardo Trebiani</span>
-        <a href="#about" class="top"
-          >Back to top <svg aria-hidden="true"><use href="#down" /></svg
-        ></a>
+        <div class="motion-settings" hidden>
+          <button
+            type="button"
+            class="motion-toggle"
+            title="Motion settings"
+            aria-expanded="false"
+            aria-controls="preferences"
+            aria-label="Motion settings"
+          >
+            Motion
+          </button>
+          <div id="preferences" hidden>
+            <label for="motion-mode">Motion</label>
+            <select id="motion-mode">
+              <option value="system">System</option>
+              <option value="on">On</option>
+              <option value="off">Off</option>
+            </select>
+            <button type="button" class="replay-postmark">Animate postmark</button>
+          </div>
+        </div>
+        <a href="#about" class="top">Back to top</a>
       </footer>
     </div>
   </body>
